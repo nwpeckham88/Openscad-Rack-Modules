@@ -1,0 +1,38 @@
+# target_id	scad_path	tags	defines
+# defines is a semicolon-separated list of OpenSCAD -D expressions.
+rack_1u_cable_power_suite/front_comb	rack_1u_cable_power_suite.scad	printable	part="front_comb"
+rack_1u_cable_power_suite/front_lacing	rack_1u_cable_power_suite.scad	printable	part="front_lacing"
+rack_1u_cable_power_suite/rear_power	rack_1u_cable_power_suite.scad	printable	part="rear_power"
+rack_1u_cable_power_suite/label_tag	rack_1u_cable_power_suite.scad	printable	part="label_tag"
+
+rack_1u_led_shadow_blade/module	rack_1u_led_shadow_blade.scad	printable	part="module"
+rack_1u_led_shadow_blade/light_blade	rack_1u_led_shadow_blade.scad	printable	part="light_blade"
+
+rack_1u_side_cable_comb_latch/base	rack_1u_side_cable_comb_latch.scad	printable	part="base"
+rack_1u_side_cable_comb_latch/latch	rack_1u_side_cable_comb_latch.scad	printable	part="latch"
+rack_1u_side_cable_comb_latch/fit_gauge	rack_1u_side_cable_comb_latch.scad	printable,utility	part="fit_gauge"
+rack_1u_side_cable_comb_latch/print_set	rack_1u_side_cable_comb_latch.scad	layout	part="print_set"
+
+rack_aesthetic_louver_1u_2u/module_1u	rack_aesthetic_louver_1u_2u.scad	printable	part="module";u_count=1
+rack_aesthetic_louver_1u_2u/module_2u	rack_aesthetic_louver_1u_2u.scad	printable	part="module";u_count=2
+rack_aesthetic_louver_1u_2u/face_1u	rack_aesthetic_louver_1u_2u.scad	printable	part="face";u_count=1
+rack_aesthetic_louver_1u_2u/face_2u	rack_aesthetic_louver_1u_2u.scad	printable	part="face";u_count=2
+
+rack-1u-rockpi-hdd/tray	rack-1u-rockpi-hdd/rack_1u_rockpi_hdd.scad	printable	part="tray"
+rack-1u-rockpi-hdd/lid	rack-1u-rockpi-hdd/rack_1u_rockpi_hdd.scad	printable	part="lid"
+
+rack-3u-fan-120mm/module	rack-3u-fan-120mm/rack_3u_fan_120mm.scad	printable	part="module"
+rack-3u-fan-120mm/face	rack-3u-fan-120mm/rack_3u_fan_120mm.scad	printable	part="face"
+
+rack-3u-fan-120mm-split/top	rack-3u-fan-120mm/rack_3u_fan_120mm_split.scad	printable	part="top"
+rack-3u-fan-120mm-split/bottom	rack-3u-fan-120mm/rack_3u_fan_120mm_split.scad	printable	part="bottom"
+rack-3u-fan-120mm-split/frame_top	rack-3u-fan-120mm/rack_3u_fan_120mm_split.scad	printable	part="frame_top"
+rack-3u-fan-120mm-split/frame_bottom	rack-3u-fan-120mm/rack_3u_fan_120mm_split.scad	printable	part="frame_bottom"
+rack-3u-fan-120mm-split/both	rack-3u-fan-120mm/rack_3u_fan_120mm_split.scad	layout	part="both"
+rack-3u-fan-120mm-split/frame_both	rack-3u-fan-120mm/rack_3u_fan_120mm_split.scad	layout	part="frame_both"
+
+rack-hdd-1u/hdd_module	rack-hdd-1u/rack_hdd_1u.scad	printable	part="hdd_module"
+rack-hdd-1u/companion	rack-hdd-1u/rack_hdd_1u.scad	printable	part="companion"
+
+rack_1u_dual_cased_pi_shelf/module	rack_1u_dual_cased_pi_shelf.scad	printable	part="module"
+rack_1u_dual_cased_pi_shelf/preview	rack_1u_dual_cased_pi_shelf.scad	preview	part="preview"
